@@ -2,14 +2,14 @@
   "app": {
     "name": "Madridista",
     "season": "2026/27",
-    "lastUpdated": "2026-12-04T20:07+01:00",
+    "lastUpdated": "2026-12-05T02:50+01:00",
     "timezone": "Europe/Madrid",
     "sources": [
       "Real Madrid C.F. — calendario oficial de LaLiga 2026/27",
       "Real Madrid C.F. — calendario Champions 2026/27",
       "LALIGA — horarios, resultados y clasificación"
     ],
-    "lastChecked": "2026-12-04T20:07+01:00"
+    "lastChecked": "2026-12-05T02:50+01:00"
   },
   "nextMatch": {
     "competition": "LaLiga",
@@ -1438,6 +1438,18 @@
     },
     {
       "pos": 7,
+      "team": "Alavés",
+      "pts": 20,
+      "pj": 15,
+      "g": 5,
+      "e": 5,
+      "p": 5,
+      "gf": 22,
+      "gc": 21,
+      "dg": 1
+    },
+    {
+      "pos": 8,
       "team": "Racing Santander",
       "pts": 20,
       "pj": 14,
@@ -1449,7 +1461,7 @@
       "dg": -10
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Athletic Club",
       "pts": 19,
       "pj": 13,
@@ -1459,18 +1471,6 @@
       "gf": 19,
       "gc": 15,
       "dg": 4
-    },
-    {
-      "pos": 9,
-      "team": "Alavés",
-      "pts": 19,
-      "pj": 14,
-      "g": 5,
-      "e": 4,
-      "p": 5,
-      "gf": 20,
-      "gc": 19,
-      "dg": 1
     },
     {
       "pos": 10,
@@ -1487,13 +1487,13 @@
     {
       "pos": 11,
       "team": "Espanyol",
-      "pts": 16,
-      "pj": 14,
+      "pts": 17,
+      "pj": 15,
       "g": 4,
-      "e": 4,
+      "e": 5,
       "p": 6,
-      "gf": 14,
-      "gc": 14,
+      "gf": 16,
+      "gc": 16,
       "dg": 0
     },
     {
@@ -2091,15 +2091,36 @@
   "monitorWindows": [
     {
       "competition": "LaLiga",
-      "date": "2026-12-04",
-      "eventId": "401882786",
-      "start": "2026-12-04T20:45+01:00",
-      "end": "2026-12-05T00:30+01:00"
+      "date": "2026-12-05",
+      "eventId": "401882780",
+      "start": "2026-12-05T13:45+01:00",
+      "end": "2026-12-05T17:30+01:00"
+    },
+    {
+      "competition": "LaLiga",
+      "date": "2026-12-05",
+      "eventId": "401882779",
+      "start": "2026-12-05T16:00+01:00",
+      "end": "2026-12-05T19:45+01:00"
+    },
+    {
+      "competition": "LaLiga",
+      "date": "2026-12-05",
+      "eventId": "401882777",
+      "start": "2026-12-05T18:15+01:00",
+      "end": "2026-12-05T22:00+01:00"
+    },
+    {
+      "competition": "LaLiga",
+      "date": "2026-12-05",
+      "eventId": "401882783",
+      "start": "2026-12-05T20:45+01:00",
+      "end": "2026-12-06T00:30+01:00"
     }
   ],
   "live": {
     "hasLiveMatches": false,
-    "updatedAt": "2026-12-04T20:07+01:00",
+    "updatedAt": "2026-12-05T02:50+01:00",
     "matches": []
   },
   "laligaOfficialStandings": [
@@ -2177,6 +2198,18 @@
     },
     {
       "pos": 7,
+      "team": "Alavés",
+      "pts": 20,
+      "pj": 15,
+      "g": 5,
+      "e": 5,
+      "p": 5,
+      "gf": 22,
+      "gc": 21,
+      "dg": 1
+    },
+    {
+      "pos": 8,
       "team": "Racing Santander",
       "pts": 20,
       "pj": 14,
@@ -2188,7 +2221,7 @@
       "dg": -10
     },
     {
-      "pos": 8,
+      "pos": 9,
       "team": "Athletic Club",
       "pts": 19,
       "pj": 13,
@@ -2198,18 +2231,6 @@
       "gf": 19,
       "gc": 15,
       "dg": 4
-    },
-    {
-      "pos": 9,
-      "team": "Alavés",
-      "pts": 19,
-      "pj": 14,
-      "g": 5,
-      "e": 4,
-      "p": 5,
-      "gf": 20,
-      "gc": 19,
-      "dg": 1
     },
     {
       "pos": 10,
@@ -2226,13 +2247,13 @@
     {
       "pos": 11,
       "team": "Espanyol",
-      "pts": 16,
-      "pj": 14,
+      "pts": 17,
+      "pj": 15,
       "g": 4,
-      "e": 4,
+      "e": 5,
       "p": 6,
-      "gf": 14,
-      "gc": 14,
+      "gf": 16,
+      "gc": 16,
       "dg": 0
     },
     {
@@ -2350,7 +2371,7 @@
       "liveGames": 0,
       "pendingOfficialGames": 0,
       "sourceIncludesLive": false,
-      "updatedAt": "2026-12-04T20:07+01:00",
+      "updatedAt": "2026-12-05T02:50+01:00",
       "trackedGames": {}
     },
     "Champions": {
@@ -2358,7 +2379,7 @@
       "liveGames": 0,
       "pendingOfficialGames": 0,
       "sourceIncludesLive": false,
-      "updatedAt": "2026-12-04T20:07+01:00"
+      "updatedAt": "2026-12-05T02:50+01:00"
     }
   },
   "championsOfficialStandings": [
@@ -2799,14 +2820,14 @@
     "LaLiga": {
       "competition": "LaLiga",
       "jornada": 15,
-      "phase": "upcoming",
+      "phase": "active",
       "windowStart": "2026-12-04",
       "windowEnd": "2026-12-07",
-      "finished": 0,
+      "finished": 1,
       "total": 10,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-04T20:05+01:00",
+      "updatedAt": "2026-12-05T02:49+01:00",
       "matches": [
         {
           "eventId": "401882786",
@@ -2817,6 +2838,21 @@
           "kickoff": "2026-12-04T21:00+01:00",
           "home": "Deportivo Alavés",
           "away": "RCD Espanyol de Barcelona",
+          "homeScore": 2,
+          "awayScore": 2,
+          "score": "2–2",
+          "status": "finished",
+          "officialSource": "LALIGA"
+        },
+        {
+          "eventId": "401882780",
+          "competition": "LaLiga",
+          "date": "2026-12-05",
+          "displayDate": "Sáb. 5 diciembre",
+          "time": "14:00",
+          "kickoff": "2026-12-05T14:00+01:00",
+          "home": "R. Racing Club",
+          "away": "RC Deportivo",
           "homeScore": 0,
           "awayScore": 0,
           "score": "0–0",
@@ -2825,23 +2861,7 @@
           "officialSource": "LALIGA"
         },
         {
-          "eventId": "",
-          "competition": "LaLiga",
-          "date": "2026-12-05",
-          "displayDate": "Sáb. 5 diciembre",
-          "time": "14:00",
-          "kickoff": "2026-12-05T14:00+01:00",
-          "home": "R. Racing Club",
-          "away": "RC Deportivo",
-          "homeScore": null,
-          "awayScore": null,
-          "score": null,
-          "status": "scheduled",
-          "liveLabel": null,
-          "officialSource": "LALIGA"
-        },
-        {
-          "eventId": "",
+          "eventId": "401882779",
           "competition": "LaLiga",
           "date": "2026-12-05",
           "displayDate": "Sáb. 5 diciembre",
@@ -2849,15 +2869,15 @@
           "kickoff": "2026-12-05T16:15+01:00",
           "home": "Rayo Vallecano",
           "away": "Levante UD",
-          "homeScore": null,
-          "awayScore": null,
-          "score": null,
+          "homeScore": 0,
+          "awayScore": 0,
+          "score": "0–0",
           "status": "scheduled",
           "liveLabel": null,
           "officialSource": "LALIGA"
         },
         {
-          "eventId": "",
+          "eventId": "401882777",
           "competition": "LaLiga",
           "date": "2026-12-05",
           "displayDate": "Sáb. 5 diciembre",
@@ -2865,15 +2885,15 @@
           "kickoff": "2026-12-05T18:30+01:00",
           "home": "Villarreal CF",
           "away": "Real Sociedad",
-          "homeScore": null,
-          "awayScore": null,
-          "score": null,
+          "homeScore": 0,
+          "awayScore": 0,
+          "score": "0–0",
           "status": "scheduled",
           "liveLabel": null,
           "officialSource": "LALIGA"
         },
         {
-          "eventId": "",
+          "eventId": "401882783",
           "competition": "LaLiga",
           "date": "2026-12-05",
           "displayDate": "Sáb. 5 diciembre",
@@ -2881,9 +2901,9 @@
           "kickoff": "2026-12-05T21:00+01:00",
           "home": "FC Barcelona",
           "away": "Celta",
-          "homeScore": null,
-          "awayScore": null,
-          "score": null,
+          "homeScore": 0,
+          "awayScore": 0,
+          "score": "0–0",
           "status": "scheduled",
           "liveLabel": null,
           "officialSource": "LALIGA"
@@ -2980,7 +3000,7 @@
       "total": 18,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-04T20:05+01:00",
+      "updatedAt": "2026-12-05T02:49+01:00",
       "matches": [
         {
           "eventId": "401915290",
@@ -3266,7 +3286,7 @@
       "total": 10,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-04T20:05+01:00",
+      "updatedAt": "2026-12-05T02:49+01:00",
       "matches": [
         {
           "eventId": "",
@@ -3440,7 +3460,7 @@
       "total": 18,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-04T20:05+01:00",
+      "updatedAt": "2026-12-05T02:49+01:00",
       "matches": [
         {
           "eventId": "401915364",
@@ -3727,7 +3747,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -3901,7 +3921,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4075,7 +4095,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4249,7 +4269,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4423,7 +4443,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4597,7 +4617,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4771,7 +4791,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:05+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4945,7 +4965,7 @@
         "total": 9,
         "live": 0,
         "postponed": 1,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5120,7 +5140,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5294,7 +5314,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5468,7 +5488,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5642,7 +5662,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5816,7 +5836,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5990,7 +6010,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6157,17 +6177,17 @@
       "15": {
         "competition": "LaLiga",
         "jornada": 15,
-        "phase": "upcoming",
+        "phase": "active",
         "windowStart": "2026-12-04",
         "windowEnd": "2026-12-07",
-        "finished": 0,
+        "finished": 1,
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
-            "eventId": "401882786",
+            "eventId": "",
             "competition": "LaLiga",
             "date": "2026-12-04",
             "displayDate": "Vie. 4 diciembre",
@@ -6175,6 +6195,22 @@
             "kickoff": "2026-12-04T21:00+01:00",
             "home": "Deportivo Alavés",
             "away": "RCD Espanyol de Barcelona",
+            "homeScore": 2,
+            "awayScore": 2,
+            "score": "2–2",
+            "status": "finished",
+            "liveLabel": null,
+            "officialSource": "LALIGA"
+          },
+          {
+            "eventId": "401882780",
+            "competition": "LaLiga",
+            "date": "2026-12-05",
+            "displayDate": "Sáb. 5 diciembre",
+            "time": "14:00",
+            "kickoff": "2026-12-05T14:00+01:00",
+            "home": "R. Racing Club",
+            "away": "RC Deportivo",
             "homeScore": 0,
             "awayScore": 0,
             "score": "0–0",
@@ -6183,23 +6219,7 @@
             "officialSource": "LALIGA"
           },
           {
-            "eventId": "",
-            "competition": "LaLiga",
-            "date": "2026-12-05",
-            "displayDate": "Sáb. 5 diciembre",
-            "time": "14:00",
-            "kickoff": "2026-12-05T14:00+01:00",
-            "home": "R. Racing Club",
-            "away": "RC Deportivo",
-            "homeScore": null,
-            "awayScore": null,
-            "score": null,
-            "status": "scheduled",
-            "liveLabel": null,
-            "officialSource": "LALIGA"
-          },
-          {
-            "eventId": "",
+            "eventId": "401882779",
             "competition": "LaLiga",
             "date": "2026-12-05",
             "displayDate": "Sáb. 5 diciembre",
@@ -6207,15 +6227,15 @@
             "kickoff": "2026-12-05T16:15+01:00",
             "home": "Rayo Vallecano",
             "away": "Levante UD",
-            "homeScore": null,
-            "awayScore": null,
-            "score": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "score": "0–0",
             "status": "scheduled",
             "liveLabel": null,
             "officialSource": "LALIGA"
           },
           {
-            "eventId": "",
+            "eventId": "401882777",
             "competition": "LaLiga",
             "date": "2026-12-05",
             "displayDate": "Sáb. 5 diciembre",
@@ -6223,15 +6243,15 @@
             "kickoff": "2026-12-05T18:30+01:00",
             "home": "Villarreal CF",
             "away": "Real Sociedad",
-            "homeScore": null,
-            "awayScore": null,
-            "score": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "score": "0–0",
             "status": "scheduled",
             "liveLabel": null,
             "officialSource": "LALIGA"
           },
           {
-            "eventId": "",
+            "eventId": "401882783",
             "competition": "LaLiga",
             "date": "2026-12-05",
             "displayDate": "Sáb. 5 diciembre",
@@ -6239,9 +6259,9 @@
             "kickoff": "2026-12-05T21:00+01:00",
             "home": "FC Barcelona",
             "away": "Celta",
-            "homeScore": null,
-            "awayScore": null,
-            "score": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "score": "0–0",
             "status": "scheduled",
             "liveLabel": null,
             "officialSource": "LALIGA"
@@ -6338,7 +6358,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6512,7 +6532,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6686,7 +6706,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6860,7 +6880,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7034,7 +7054,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7208,7 +7228,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7382,7 +7402,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7556,7 +7576,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7730,7 +7750,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7904,7 +7924,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8078,7 +8098,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8252,7 +8272,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8426,7 +8446,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8600,7 +8620,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8774,7 +8794,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8948,7 +8968,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9122,7 +9142,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:06+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9296,7 +9316,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9470,7 +9490,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9644,7 +9664,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9818,7 +9838,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9992,7 +10012,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:49+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10166,7 +10186,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10342,7 +10362,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915452",
@@ -10626,7 +10646,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915418",
@@ -10892,7 +10912,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915403",
@@ -11158,7 +11178,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915311",
@@ -11424,7 +11444,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915380",
@@ -11690,7 +11710,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915290",
@@ -11974,7 +11994,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915364",
@@ -12258,7 +12278,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-04T20:07+01:00",
+        "updatedAt": "2026-12-05T02:50+01:00",
         "matches": [
           {
             "eventId": "401915346",
@@ -12535,7 +12555,7 @@
     }
   },
   "jornadasCatalogMeta": {
-    "updatedAt": "2026-12-04T20:07+01:00",
+    "updatedAt": "2026-12-05T02:50+01:00",
     "laligaLoaded": 38,
     "championsLoaded": 8,
     "rebuiltAt": "2026-09-18T21:52+02:00",
