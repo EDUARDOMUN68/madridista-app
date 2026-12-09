@@ -2,14 +2,14 @@
   "app": {
     "name": "Madridista",
     "season": "2026/27",
-    "lastUpdated": "2026-12-09T06:50+01:00",
+    "lastUpdated": "2026-12-09T22:05+01:00",
     "timezone": "Europe/Madrid",
     "sources": [
       "Real Madrid C.F. — calendario oficial de LaLiga 2026/27",
       "Real Madrid C.F. — calendario Champions 2026/27",
       "LALIGA — horarios, resultados y clasificación"
     ],
-    "lastChecked": "2026-12-09T06:50+01:00"
+    "lastChecked": "2026-12-09T22:05+01:00"
   },
   "nextMatch": {
     "competition": "Champions",
@@ -19,10 +19,11 @@
     "venue": "away",
     "opponent": "Arsenal",
     "time": "21:00",
-    "status": "scheduled",
-    "score": null,
+    "status": "live",
+    "score": "2–4",
     "tv": [],
-    "eventId": "401915367"
+    "eventId": "401915367",
+    "liveLabel": "HT"
   },
   "fixtures": [
     {
@@ -1087,10 +1088,11 @@
       "venue": "away",
       "opponent": "Arsenal",
       "time": "21:00",
-      "status": "scheduled",
-      "score": null,
+      "status": "live",
+      "score": "2–4",
       "tv": [],
-      "eventId": "401915367"
+      "eventId": "401915367",
+      "liveLabel": "HT"
     },
     {
       "competition": "LaLiga",
@@ -1450,6 +1452,18 @@
     },
     {
       "pos": 6,
+      "team": "Athletic Club",
+      "pts": 23,
+      "pj": 15,
+      "g": 6,
+      "e": 5,
+      "p": 4,
+      "gf": 25,
+      "gc": 16,
+      "dg": 9
+    },
+    {
+      "pos": 7,
       "team": "Real Sociedad",
       "pts": 22,
       "pj": 16,
@@ -1461,7 +1475,7 @@
       "dg": -8
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Villarreal",
       "pts": 21,
       "pj": 15,
@@ -1470,18 +1484,6 @@
       "p": 6,
       "gf": 24,
       "gc": 20,
-      "dg": 4
-    },
-    {
-      "pos": 8,
-      "team": "Athletic Club",
-      "pts": 20,
-      "pj": 14,
-      "g": 5,
-      "e": 5,
-      "p": 4,
-      "gf": 20,
-      "gc": 16,
       "dg": 4
     },
     {
@@ -1536,13 +1538,13 @@
       "pos": 13,
       "team": "Rayo Vallecano",
       "pts": 18,
-      "pj": 14,
+      "pj": 15,
       "g": 5,
       "e": 3,
-      "p": 6,
+      "p": 7,
       "gf": 18,
-      "gc": 23,
-      "dg": -5
+      "gc": 28,
+      "dg": -10
     },
     {
       "pos": 14,
@@ -1632,6 +1634,22 @@
   "championsStandings": [
     {
       "pos": 1,
+      "team": "Real Madrid",
+      "pts": 18,
+      "pj": 6,
+      "g": 6,
+      "e": 0,
+      "p": 0,
+      "gf": 22,
+      "gc": 10,
+      "dg": 12,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "HT",
+      "liveScore": "2–4"
+    },
+    {
+      "pos": 2,
       "team": "Barcelona",
       "pts": 15,
       "pj": 6,
@@ -1641,18 +1659,6 @@
       "gf": 20,
       "gc": 8,
       "dg": 12
-    },
-    {
-      "pos": 2,
-      "team": "Real Madrid",
-      "pts": 15,
-      "pj": 5,
-      "g": 5,
-      "e": 0,
-      "p": 0,
-      "gf": 18,
-      "gc": 8,
-      "dg": 10
     },
     {
       "pos": 3,
@@ -1669,10 +1675,10 @@
     {
       "pos": 4,
       "team": "Como",
-      "pts": 12,
-      "pj": 5,
+      "pts": 13,
+      "pj": 6,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 20,
       "gc": 6,
@@ -1681,22 +1687,26 @@
     {
       "pos": 5,
       "team": "Liverpool",
-      "pts": 12,
-      "pj": 5,
+      "pts": 13,
+      "pj": 6,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 17,
       "gc": 10,
-      "dg": 7
+      "dg": 7,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "47'",
+      "liveScore": "0–0"
     },
     {
       "pos": 6,
       "team": "Real Betis",
-      "pts": 12,
-      "pj": 5,
+      "pts": 13,
+      "pj": 6,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 10,
       "gc": 6,
@@ -1704,15 +1714,19 @@
     },
     {
       "pos": 7,
-      "team": "Arsenal",
-      "pts": 11,
-      "pj": 5,
-      "g": 3,
-      "e": 2,
-      "p": 0,
-      "gf": 9,
-      "gc": 4,
-      "dg": 5
+      "team": "Internazionale",
+      "pts": 12,
+      "pj": 6,
+      "g": 4,
+      "e": 0,
+      "p": 2,
+      "gf": 11,
+      "gc": 6,
+      "dg": 5,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "HT",
+      "liveScore": "0–1"
     },
     {
       "pos": 8,
@@ -1728,6 +1742,38 @@
     },
     {
       "pos": 9,
+      "team": "Arsenal",
+      "pts": 11,
+      "pj": 6,
+      "g": 3,
+      "e": 2,
+      "p": 1,
+      "gf": 11,
+      "gc": 8,
+      "dg": 3,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "HT",
+      "liveScore": "2–4"
+    },
+    {
+      "pos": 10,
+      "team": "Fenerbahce",
+      "pts": 11,
+      "pj": 6,
+      "g": 3,
+      "e": 2,
+      "p": 1,
+      "gf": 8,
+      "gc": 11,
+      "dg": -3,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "48'",
+      "liveScore": "0–1"
+    },
+    {
+      "pos": 11,
       "team": "Aston Villa",
       "pts": 10,
       "pj": 6,
@@ -1739,7 +1785,7 @@
       "dg": 5
     },
     {
-      "pos": 10,
+      "pos": 12,
       "team": "Manchester City",
       "pts": 10,
       "pj": 6,
@@ -1751,19 +1797,39 @@
       "dg": 4
     },
     {
-      "pos": 11,
-      "team": "Borussia Dortmund",
+      "pos": 13,
+      "team": "Atlético Madrid",
       "pts": 10,
-      "pj": 5,
+      "pj": 6,
       "g": 3,
       "e": 1,
-      "p": 1,
-      "gf": 8,
-      "gc": 6,
-      "dg": 2
+      "p": 2,
+      "gf": 7,
+      "gc": 5,
+      "dg": 2,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "HT",
+      "liveScore": "0–1"
     },
     {
-      "pos": 12,
+      "pos": 14,
+      "team": "Borussia Dortmund",
+      "pts": 10,
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 8,
+      "gc": 7,
+      "dg": 1,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "HT",
+      "liveScore": "0–1"
+    },
+    {
+      "pos": 15,
       "team": "Galatasaray",
       "pts": 10,
       "pj": 6,
@@ -1775,19 +1841,7 @@
       "dg": 0
     },
     {
-      "pos": 13,
-      "team": "Internazionale",
-      "pts": 9,
-      "pj": 5,
-      "g": 3,
-      "e": 0,
-      "p": 2,
-      "gf": 10,
-      "gc": 6,
-      "dg": 4
-    },
-    {
-      "pos": 14,
+      "pos": 16,
       "team": "Club Brugge",
       "pts": 9,
       "pj": 6,
@@ -1799,7 +1853,7 @@
       "dg": 0
     },
     {
-      "pos": 15,
+      "pos": 17,
       "team": "Villarreal",
       "pts": 9,
       "pj": 6,
@@ -1811,7 +1865,7 @@
       "dg": -3
     },
     {
-      "pos": 16,
+      "pos": 18,
       "team": "Bayern Munich",
       "pts": 8,
       "pj": 6,
@@ -1823,7 +1877,7 @@
       "dg": 4
     },
     {
-      "pos": 17,
+      "pos": 19,
       "team": "Manchester United",
       "pts": 8,
       "pj": 6,
@@ -1835,43 +1889,51 @@
       "dg": 0
     },
     {
-      "pos": 18,
-      "team": "Fenerbahce",
-      "pts": 8,
-      "pj": 5,
-      "g": 2,
-      "e": 2,
-      "p": 1,
-      "gf": 7,
-      "gc": 11,
-      "dg": -4
-    },
-    {
-      "pos": 19,
-      "team": "VfB Stuttgart",
-      "pts": 7,
-      "pj": 5,
-      "g": 2,
-      "e": 1,
-      "p": 2,
-      "gf": 7,
-      "gc": 6,
-      "dg": 1
-    },
-    {
       "pos": 20,
-      "team": "Atlético Madrid",
+      "team": "Shakhtar Donetsk",
       "pts": 7,
-      "pj": 5,
+      "pj": 6,
       "g": 2,
       "e": 1,
-      "p": 2,
-      "gf": 6,
+      "p": 3,
+      "gf": 7,
       "gc": 5,
-      "dg": 1
+      "dg": 2
     },
     {
       "pos": 21,
+      "team": "VfB Stuttgart",
+      "pts": 7,
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 7,
+      "gc": 7,
+      "dg": 0,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "49'",
+      "liveScore": "0–1"
+    },
+    {
+      "pos": 22,
+      "team": "FC Porto",
+      "pts": 7,
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 7,
+      "gc": 7,
+      "dg": 0,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "47'",
+      "liveScore": "0–0"
+    },
+    {
+      "pos": 23,
       "team": "Viking FK",
       "pts": 7,
       "pj": 6,
@@ -1883,7 +1945,7 @@
       "dg": -2
     },
     {
-      "pos": 22,
+      "pos": 24,
       "team": "Napoli",
       "pts": 7,
       "pj": 6,
@@ -1895,7 +1957,7 @@
       "dg": -4
     },
     {
-      "pos": 23,
+      "pos": 25,
       "team": "RB Leipzig",
       "pts": 7,
       "pj": 6,
@@ -1907,19 +1969,39 @@
       "dg": -4
     },
     {
-      "pos": 24,
-      "team": "Bodo/Glimt",
+      "pos": 26,
+      "team": "Lille",
       "pts": 7,
-      "pj": 5,
+      "pj": 6,
       "g": 2,
       "e": 1,
-      "p": 2,
-      "gf": 5,
-      "gc": 9,
-      "dg": -4
+      "p": 3,
+      "gf": 7,
+      "gc": 11,
+      "dg": -4,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "49'",
+      "liveScore": "0–1"
     },
     {
-      "pos": 25,
+      "pos": 27,
+      "team": "Bodo/Glimt",
+      "pts": 7,
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 5,
+      "gc": 11,
+      "dg": -6,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "47'",
+      "liveScore": "2–0"
+    },
+    {
+      "pos": 28,
       "team": "AS Roma",
       "pts": 6,
       "pj": 6,
@@ -1931,43 +2013,39 @@
       "dg": 2
     },
     {
-      "pos": 26,
+      "pos": 29,
       "team": "LASK Linz",
       "pts": 6,
-      "pj": 5,
+      "pj": 6,
       "g": 2,
       "e": 0,
-      "p": 3,
+      "p": 4,
       "gf": 10,
-      "gc": 10,
-      "dg": 0
+      "gc": 11,
+      "dg": -1,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "48'",
+      "liveScore": "0–1"
     },
     {
-      "pos": 27,
-      "team": "FC Porto",
+      "pos": 30,
+      "team": "Lens",
       "pts": 6,
-      "pj": 5,
+      "pj": 6,
       "g": 2,
       "e": 0,
-      "p": 3,
+      "p": 4,
       "gf": 7,
-      "gc": 7,
-      "dg": 0
+      "gc": 19,
+      "dg": -12,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "47'",
+      "liveScore": "2–0"
     },
     {
-      "pos": 28,
-      "team": "Shakhtar Donetsk",
-      "pts": 4,
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "gf": 4,
-      "gc": 5,
-      "dg": -1
-    },
-    {
-      "pos": 29,
+      "pos": 31,
       "team": "Slavia Prague",
       "pts": 4,
       "pj": 6,
@@ -1979,31 +2057,23 @@
       "dg": -3
     },
     {
-      "pos": 30,
-      "team": "Lille",
-      "pts": 4,
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "gf": 6,
-      "gc": 11,
-      "dg": -5
-    },
-    {
-      "pos": 31,
+      "pos": 32,
       "team": "PSV Eindhoven",
       "pts": 4,
-      "pj": 5,
+      "pj": 6,
       "g": 1,
       "e": 1,
-      "p": 3,
+      "p": 4,
       "gf": 4,
-      "gc": 9,
-      "dg": -5
+      "gc": 10,
+      "dg": -6,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "HT",
+      "liveScore": "0–1"
     },
     {
-      "pos": 32,
+      "pos": 33,
       "team": "AEK Athens",
       "pts": 4,
       "pj": 6,
@@ -2015,7 +2085,7 @@
       "dg": -7
     },
     {
-      "pos": 33,
+      "pos": 34,
       "team": "Feyenoord Rotterdam",
       "pts": 3,
       "pj": 6,
@@ -2027,7 +2097,7 @@
       "dg": -9
     },
     {
-      "pos": 34,
+      "pos": 35,
       "team": "Sabah FK",
       "pts": 3,
       "pj": 6,
@@ -2039,28 +2109,16 @@
       "dg": -11
     },
     {
-      "pos": 35,
-      "team": "Lens",
-      "pts": 3,
-      "pj": 5,
-      "g": 1,
-      "e": 0,
-      "p": 4,
-      "gf": 5,
-      "gc": 19,
-      "dg": -14
-    },
-    {
       "pos": 36,
       "team": "Slovan Bratislava",
       "pts": 0,
-      "pj": 5,
+      "pj": 6,
       "g": 0,
       "e": 0,
-      "p": 5,
+      "p": 6,
       "gf": 1,
-      "gc": 19,
-      "dg": -18
+      "gc": 22,
+      "dg": -21
     }
   ],
   "championsStandingsStatus": "active",
@@ -2185,9 +2243,115 @@
     }
   ],
   "live": {
-    "hasLiveMatches": false,
-    "updatedAt": "2026-12-09T06:50+01:00",
-    "matches": []
+    "hasLiveMatches": true,
+    "updatedAt": "2026-12-09T22:05+01:00",
+    "matches": [
+      {
+        "eventId": "401915367",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "Arsenal",
+        "away": "Real Madrid",
+        "homeScore": 2,
+        "awayScore": 4,
+        "score": "2–4",
+        "status": "live",
+        "liveLabel": "HT"
+      },
+      {
+        "eventId": "401915368",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "Borussia Dortmund",
+        "away": "Internazionale",
+        "homeScore": 0,
+        "awayScore": 1,
+        "score": "0–1",
+        "status": "live",
+        "liveLabel": "HT"
+      },
+      {
+        "eventId": "401915281",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "LASK Linz",
+        "away": "Fenerbahce",
+        "homeScore": 0,
+        "awayScore": 1,
+        "score": "0–1",
+        "status": "live",
+        "liveLabel": "48'"
+      },
+      {
+        "eventId": "401915370",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "Lens",
+        "away": "Bodo/Glimt",
+        "homeScore": 2,
+        "awayScore": 0,
+        "score": "2–0",
+        "status": "live",
+        "liveLabel": "47'"
+      },
+      {
+        "eventId": "401915369",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "Liverpool",
+        "away": "FC Porto",
+        "homeScore": 0,
+        "awayScore": 0,
+        "score": "0–0",
+        "status": "live",
+        "liveLabel": "47'"
+      },
+      {
+        "eventId": "401915366",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "PSV Eindhoven",
+        "away": "Atlético Madrid",
+        "homeScore": 0,
+        "awayScore": 1,
+        "score": "0–1",
+        "status": "live",
+        "liveLabel": "HT"
+      },
+      {
+        "eventId": "401915365",
+        "competition": "Champions",
+        "date": "2026-12-09",
+        "displayDate": "Mié. 9 diciembre",
+        "time": "21:00",
+        "kickoff": "2026-12-09T21:00+01:00",
+        "home": "VfB Stuttgart",
+        "away": "Lille",
+        "homeScore": 0,
+        "awayScore": 1,
+        "score": "0–1",
+        "status": "live",
+        "liveLabel": "49'"
+      }
+    ]
   },
   "laligaOfficialStandings": [
     {
@@ -2252,6 +2416,18 @@
     },
     {
       "pos": 6,
+      "team": "Athletic Club",
+      "pts": 23,
+      "pj": 15,
+      "g": 6,
+      "e": 5,
+      "p": 4,
+      "gf": 25,
+      "gc": 16,
+      "dg": 9
+    },
+    {
+      "pos": 7,
       "team": "Real Sociedad",
       "pts": 22,
       "pj": 16,
@@ -2263,7 +2439,7 @@
       "dg": -8
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Villarreal",
       "pts": 21,
       "pj": 15,
@@ -2272,18 +2448,6 @@
       "p": 6,
       "gf": 24,
       "gc": 20,
-      "dg": 4
-    },
-    {
-      "pos": 8,
-      "team": "Athletic Club",
-      "pts": 20,
-      "pj": 14,
-      "g": 5,
-      "e": 5,
-      "p": 4,
-      "gf": 20,
-      "gc": 16,
       "dg": 4
     },
     {
@@ -2338,13 +2502,13 @@
       "pos": 13,
       "team": "Rayo Vallecano",
       "pts": 18,
-      "pj": 14,
+      "pj": 15,
       "g": 5,
       "e": 3,
-      "p": 6,
+      "p": 7,
       "gf": 18,
-      "gc": 23,
-      "dg": -5
+      "gc": 28,
+      "dg": -10
     },
     {
       "pos": 14,
@@ -2437,15 +2601,27 @@
       "liveGames": 0,
       "pendingOfficialGames": 0,
       "sourceIncludesLive": false,
-      "updatedAt": "2026-12-09T06:50+01:00",
-      "trackedGames": {}
+      "updatedAt": "2026-12-09T22:05+01:00",
+      "trackedGames": {
+        "401882849": {
+          "eventId": "401882849",
+          "date": "2026-12-09",
+          "home": "Rayo Vallecano",
+          "away": "Athletic Club",
+          "homeScore": 0,
+          "awayScore": 5,
+          "score": "0–5",
+          "status": "finished",
+          "absorbed": true
+        }
+      }
     },
     "Champions": {
-      "mode": "official",
-      "liveGames": 0,
+      "mode": "provisional",
+      "liveGames": 7,
       "pendingOfficialGames": 0,
       "sourceIncludesLive": false,
-      "updatedAt": "2026-12-09T06:50+01:00"
+      "updatedAt": "2026-12-09T22:05+01:00"
     }
   },
   "championsOfficialStandings": [
@@ -2488,10 +2664,10 @@
     {
       "pos": 4,
       "team": "Como",
-      "pts": 12,
-      "pj": 5,
+      "pts": 13,
+      "pj": 6,
       "g": 4,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 20,
       "gc": 6,
@@ -2499,6 +2675,18 @@
     },
     {
       "pos": 5,
+      "team": "Real Betis",
+      "pts": 13,
+      "pj": 6,
+      "g": 4,
+      "e": 1,
+      "p": 1,
+      "gf": 10,
+      "gc": 6,
+      "dg": 4
+    },
+    {
+      "pos": 6,
       "team": "Liverpool",
       "pts": 12,
       "pj": 5,
@@ -2508,18 +2696,6 @@
       "gf": 17,
       "gc": 10,
       "dg": 7
-    },
-    {
-      "pos": 6,
-      "team": "Real Betis",
-      "pts": 12,
-      "pj": 5,
-      "g": 4,
-      "e": 0,
-      "p": 1,
-      "gf": 10,
-      "gc": 6,
-      "dg": 4
     },
     {
       "pos": 7,
@@ -2667,6 +2843,18 @@
     },
     {
       "pos": 19,
+      "team": "Shakhtar Donetsk",
+      "pts": 7,
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 7,
+      "gc": 5,
+      "dg": 2
+    },
+    {
+      "pos": 20,
       "team": "VfB Stuttgart",
       "pts": 7,
       "pj": 5,
@@ -2678,7 +2866,7 @@
       "dg": 1
     },
     {
-      "pos": 20,
+      "pos": 21,
       "team": "Atlético Madrid",
       "pts": 7,
       "pj": 5,
@@ -2690,7 +2878,7 @@
       "dg": 1
     },
     {
-      "pos": 21,
+      "pos": 22,
       "team": "Viking FK",
       "pts": 7,
       "pj": 6,
@@ -2702,7 +2890,7 @@
       "dg": -2
     },
     {
-      "pos": 22,
+      "pos": 23,
       "team": "Napoli",
       "pts": 7,
       "pj": 6,
@@ -2714,7 +2902,7 @@
       "dg": -4
     },
     {
-      "pos": 23,
+      "pos": 24,
       "team": "RB Leipzig",
       "pts": 7,
       "pj": 6,
@@ -2726,7 +2914,7 @@
       "dg": -4
     },
     {
-      "pos": 24,
+      "pos": 25,
       "team": "Bodo/Glimt",
       "pts": 7,
       "pj": 5,
@@ -2738,7 +2926,7 @@
       "dg": -4
     },
     {
-      "pos": 25,
+      "pos": 26,
       "team": "AS Roma",
       "pts": 6,
       "pj": 6,
@@ -2750,7 +2938,7 @@
       "dg": 2
     },
     {
-      "pos": 26,
+      "pos": 27,
       "team": "LASK Linz",
       "pts": 6,
       "pj": 5,
@@ -2762,7 +2950,7 @@
       "dg": 0
     },
     {
-      "pos": 27,
+      "pos": 28,
       "team": "FC Porto",
       "pts": 6,
       "pj": 5,
@@ -2772,18 +2960,6 @@
       "gf": 7,
       "gc": 7,
       "dg": 0
-    },
-    {
-      "pos": 28,
-      "team": "Shakhtar Donetsk",
-      "pts": 4,
-      "pj": 5,
-      "g": 1,
-      "e": 1,
-      "p": 3,
-      "gf": 4,
-      "gc": 5,
-      "dg": -1
     },
     {
       "pos": 29,
@@ -2873,13 +3049,13 @@
       "pos": 36,
       "team": "Slovan Bratislava",
       "pts": 0,
-      "pj": 5,
+      "pj": 6,
       "g": 0,
       "e": 0,
-      "p": 5,
+      "p": 6,
       "gf": 1,
-      "gc": 19,
-      "dg": -18
+      "gc": 22,
+      "dg": -21
     }
   ],
   "jornadas": {
@@ -2893,7 +3069,7 @@
       "total": 10,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-09T06:48+01:00",
+      "updatedAt": "2026-12-09T22:03+01:00",
       "matches": [
         {
           "eventId": "",
@@ -3063,11 +3239,11 @@
       "phase": "active",
       "windowStart": "2026-12-07",
       "windowEnd": "2026-12-11",
-      "finished": 9,
+      "finished": 11,
       "total": 18,
-      "live": 0,
+      "live": 7,
       "postponed": 0,
-      "updatedAt": "2026-12-09T06:48+01:00",
+      "updatedAt": "2026-12-09T22:03+01:00",
       "matches": [
         {
           "eventId": "401915290",
@@ -3216,7 +3392,7 @@
           "homeScore": 0,
           "awayScore": 0,
           "score": "0–0",
-          "status": "scheduled",
+          "status": "finished",
           "liveLabel": null
         },
         {
@@ -3229,9 +3405,9 @@
           "home": "Slovan Bratislava",
           "away": "Shakhtar Donetsk",
           "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
+          "awayScore": 3,
+          "score": "0–3",
+          "status": "finished",
           "liveLabel": null
         },
         {
@@ -3243,11 +3419,11 @@
           "kickoff": "2026-12-09T21:00+01:00",
           "home": "Arsenal",
           "away": "Real Madrid",
-          "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "homeScore": 2,
+          "awayScore": 4,
+          "score": "2–4",
+          "status": "live",
+          "liveLabel": "HT"
         },
         {
           "eventId": "401915368",
@@ -3259,10 +3435,10 @@
           "home": "Borussia Dortmund",
           "away": "Internazionale",
           "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "awayScore": 1,
+          "score": "0–1",
+          "status": "live",
+          "liveLabel": "HT"
         },
         {
           "eventId": "401915281",
@@ -3274,10 +3450,10 @@
           "home": "LASK Linz",
           "away": "Fenerbahce",
           "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "awayScore": 1,
+          "score": "0–1",
+          "status": "live",
+          "liveLabel": "46'"
         },
         {
           "eventId": "401915370",
@@ -3288,11 +3464,11 @@
           "kickoff": "2026-12-09T21:00+01:00",
           "home": "Lens",
           "away": "Bodo/Glimt",
-          "homeScore": 0,
+          "homeScore": 2,
           "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "score": "2–0",
+          "status": "live",
+          "liveLabel": "HT"
         },
         {
           "eventId": "401915369",
@@ -3306,8 +3482,8 @@
           "homeScore": 0,
           "awayScore": 0,
           "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "status": "live",
+          "liveLabel": "HT"
         },
         {
           "eventId": "401915366",
@@ -3319,10 +3495,10 @@
           "home": "PSV Eindhoven",
           "away": "Atlético Madrid",
           "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "awayScore": 1,
+          "score": "0–1",
+          "status": "live",
+          "liveLabel": "HT"
         },
         {
           "eventId": "401915365",
@@ -3334,10 +3510,10 @@
           "home": "VfB Stuttgart",
           "away": "Lille",
           "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null
+          "awayScore": 1,
+          "score": "0–1",
+          "status": "live",
+          "liveLabel": "47'"
         }
       ]
     }
@@ -3353,7 +3529,7 @@
       "total": 10,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-09T06:48+01:00",
+      "updatedAt": "2026-12-09T22:03+01:00",
       "matches": [
         {
           "eventId": "",
@@ -3527,7 +3703,7 @@
       "total": 18,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2026-12-09T06:48+01:00",
+      "updatedAt": "2026-12-09T22:03+01:00",
       "matches": [
         {
           "eventId": "401915364",
@@ -3814,7 +3990,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:03+01:00",
         "matches": [
           {
             "eventId": "",
@@ -3988,7 +4164,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:03+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4162,7 +4338,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:03+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4336,7 +4512,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4510,7 +4686,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4684,7 +4860,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4858,7 +5034,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5025,14 +5201,14 @@
       "8": {
         "competition": "LaLiga",
         "jornada": 8,
-        "phase": "active",
+        "phase": "complete",
         "windowStart": "2026-10-09",
         "windowEnd": "2026-12-09",
-        "finished": 9,
+        "finished": 10,
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5188,12 +5364,10 @@
             "home": "Rayo Vallecano",
             "away": "Athletic Club",
             "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null,
-            "officialSource": "LALIGA",
-            "rescheduled": true
+            "awayScore": 5,
+            "score": "0–5",
+            "status": "finished",
+            "officialSource": "LALIGA"
           }
         ]
       },
@@ -5207,7 +5381,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5381,7 +5555,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5555,7 +5729,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5729,7 +5903,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5903,7 +6077,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:48+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6077,7 +6251,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6251,7 +6425,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6425,7 +6599,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6599,7 +6773,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6773,7 +6947,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6947,7 +7121,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7121,7 +7295,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7295,7 +7469,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7469,7 +7643,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7643,7 +7817,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7817,7 +7991,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:04+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7991,7 +8165,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8165,7 +8339,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8339,7 +8513,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8513,7 +8687,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8687,7 +8861,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8861,7 +9035,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9035,7 +9209,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9209,7 +9383,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9383,7 +9557,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9557,7 +9731,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9731,7 +9905,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9905,7 +10079,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10079,7 +10253,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:49+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10253,7 +10427,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10429,7 +10603,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915452",
@@ -10713,7 +10887,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915418",
@@ -10979,7 +11153,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915403",
@@ -11245,7 +11419,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915311",
@@ -11511,7 +11685,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915380",
@@ -11773,11 +11947,11 @@
         "phase": "active",
         "windowStart": "2026-12-07",
         "windowEnd": "2026-12-11",
-        "finished": 9,
+        "finished": 11,
         "total": 18,
-        "live": 0,
+        "live": 7,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915290",
@@ -11917,8 +12091,7 @@
             "homeScore": 0,
             "awayScore": 0,
             "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "status": "finished"
           },
           {
             "eventId": "401915282",
@@ -11930,10 +12103,9 @@
             "home": "Slovan Bratislava",
             "away": "Shakhtar Donetsk",
             "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "awayScore": 3,
+            "score": "0–3",
+            "status": "finished"
           },
           {
             "eventId": "401915367",
@@ -11944,11 +12116,11 @@
             "kickoff": "2026-12-09T21:00+01:00",
             "home": "Arsenal",
             "away": "Real Madrid",
-            "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "homeScore": 2,
+            "awayScore": 4,
+            "score": "2–4",
+            "status": "live",
+            "liveLabel": "HT"
           },
           {
             "eventId": "401915368",
@@ -11960,10 +12132,10 @@
             "home": "Borussia Dortmund",
             "away": "Internazionale",
             "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "awayScore": 1,
+            "score": "0–1",
+            "status": "live",
+            "liveLabel": "HT"
           },
           {
             "eventId": "401915281",
@@ -11975,10 +12147,10 @@
             "home": "LASK Linz",
             "away": "Fenerbahce",
             "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "awayScore": 1,
+            "score": "0–1",
+            "status": "live",
+            "liveLabel": "48'"
           },
           {
             "eventId": "401915370",
@@ -11989,11 +12161,11 @@
             "kickoff": "2026-12-09T21:00+01:00",
             "home": "Lens",
             "away": "Bodo/Glimt",
-            "homeScore": 0,
+            "homeScore": 2,
             "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "score": "2–0",
+            "status": "live",
+            "liveLabel": "47'"
           },
           {
             "eventId": "401915369",
@@ -12007,8 +12179,8 @@
             "homeScore": 0,
             "awayScore": 0,
             "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "status": "live",
+            "liveLabel": "47'"
           },
           {
             "eventId": "401915366",
@@ -12020,10 +12192,10 @@
             "home": "PSV Eindhoven",
             "away": "Atlético Madrid",
             "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "awayScore": 1,
+            "score": "0–1",
+            "status": "live",
+            "liveLabel": "HT"
           },
           {
             "eventId": "401915365",
@@ -12035,10 +12207,10 @@
             "home": "VfB Stuttgart",
             "away": "Lille",
             "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null
+            "awayScore": 1,
+            "score": "0–1",
+            "status": "live",
+            "liveLabel": "49'"
           }
         ]
       },
@@ -12052,7 +12224,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915364",
@@ -12336,7 +12508,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2026-12-09T06:50+01:00",
+        "updatedAt": "2026-12-09T22:05+01:00",
         "matches": [
           {
             "eventId": "401915346",
@@ -12613,7 +12785,7 @@
     }
   },
   "jornadasCatalogMeta": {
-    "updatedAt": "2026-12-09T06:50+01:00",
+    "updatedAt": "2026-12-09T22:05+01:00",
     "laligaLoaded": 38,
     "championsLoaded": 8,
     "rebuiltAt": "2026-09-18T21:52+02:00",
