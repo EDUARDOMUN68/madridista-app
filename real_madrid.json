@@ -2,14 +2,14 @@
   "app": {
     "name": "Madridista",
     "season": "2026/27",
-    "lastUpdated": "2027-01-02T15:31+01:00",
+    "lastUpdated": "2027-01-02T21:02+01:00",
     "timezone": "Europe/Madrid",
     "sources": [
       "Real Madrid C.F. — calendario oficial de LaLiga 2026/27",
       "Real Madrid C.F. — calendario Champions 2026/27",
       "LALIGA — horarios, resultados y clasificación"
     ],
-    "lastChecked": "2027-01-02T15:31+01:00"
+    "lastChecked": "2027-01-02T21:02+01:00"
   },
   "nextMatch": {
     "competition": "LaLiga",
@@ -1529,14 +1529,18 @@
     {
       "pos": 1,
       "team": "Barcelona",
-      "pts": 51,
-      "pj": 18,
+      "pts": 52,
+      "pj": 19,
       "g": 17,
-      "e": 0,
+      "e": 1,
       "p": 1,
       "gf": 71,
       "gc": 18,
-      "dg": 53
+      "dg": 53,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "2'",
+      "liveScore": "0–0"
     },
     {
       "pos": 2,
@@ -1560,11 +1564,7 @@
       "p": 4,
       "gf": 41,
       "gc": 23,
-      "dg": 18,
-      "provisional": true,
-      "live": true,
-      "liveLabel": "70'",
-      "liveScore": "1–2"
+      "dg": 18
     },
     {
       "pos": 4,
@@ -1617,13 +1617,13 @@
     {
       "pos": 8,
       "team": "Real Sociedad",
-      "pts": 25,
-      "pj": 18,
+      "pts": 26,
+      "pj": 19,
       "g": 8,
-      "e": 1,
+      "e": 2,
       "p": 9,
-      "gf": 28,
-      "gc": 37,
+      "gf": 29,
+      "gc": 38,
       "dg": -9
     },
     {
@@ -1641,14 +1641,18 @@
     {
       "pos": 10,
       "team": "Espanyol",
-      "pts": 21,
-      "pj": 17,
+      "pts": 22,
+      "pj": 18,
       "g": 5,
-      "e": 6,
+      "e": 7,
       "p": 6,
       "gf": 19,
       "gc": 17,
-      "dg": 2
+      "dg": 2,
+      "provisional": true,
+      "live": true,
+      "liveLabel": "2'",
+      "liveScore": "0–0"
     },
     {
       "pos": 11,
@@ -1660,11 +1664,7 @@
       "p": 9,
       "gf": 22,
       "gc": 34,
-      "dg": -12,
-      "provisional": true,
-      "live": true,
-      "liveLabel": "70'",
-      "liveScore": "1–2"
+      "dg": -12
     },
     {
       "pos": 12,
@@ -1680,6 +1680,18 @@
     },
     {
       "pos": 13,
+      "team": "Osasuna",
+      "pts": 20,
+      "pj": 18,
+      "g": 5,
+      "e": 5,
+      "p": 8,
+      "gf": 18,
+      "gc": 33,
+      "dg": -15
+    },
+    {
+      "pos": 14,
       "team": "Deportivo",
       "pts": 19,
       "pj": 17,
@@ -1691,24 +1703,12 @@
       "dg": -7
     },
     {
-      "pos": 14,
-      "team": "Osasuna",
-      "pts": 19,
-      "pj": 17,
-      "g": 5,
-      "e": 4,
-      "p": 8,
-      "gf": 17,
-      "gc": 32,
-      "dg": -15
-    },
-    {
       "pos": 15,
       "team": "Valencia",
-      "pts": 17,
-      "pj": 17,
+      "pts": 18,
+      "pj": 18,
       "g": 4,
-      "e": 5,
+      "e": 6,
       "p": 8,
       "gf": 15,
       "gc": 25,
@@ -1741,10 +1741,10 @@
     {
       "pos": 18,
       "team": "Levante",
-      "pts": 13,
-      "pj": 17,
+      "pts": 14,
+      "pj": 18,
       "g": 2,
-      "e": 7,
+      "e": 8,
       "p": 8,
       "gf": 22,
       "gc": 31,
@@ -2290,22 +2290,22 @@
   ],
   "live": {
     "hasLiveMatches": true,
-    "updatedAt": "2027-01-02T15:31+01:00",
+    "updatedAt": "2027-01-02T21:02+01:00",
     "matches": [
       {
-        "eventId": "401882750",
+        "eventId": "401882754",
         "competition": "LaLiga",
         "date": "2027-01-02",
         "displayDate": "Sáb. 2 enero",
-        "time": "14:00",
-        "kickoff": "2027-01-02T14:00+01:00",
-        "home": "Rayo Vallecano",
-        "away": "Atlético Madrid",
-        "homeScore": 1,
-        "awayScore": 2,
-        "score": "1–2",
+        "time": "21:00",
+        "kickoff": "2027-01-02T21:00+01:00",
+        "home": "Espanyol",
+        "away": "Barcelona",
+        "homeScore": 0,
+        "awayScore": 0,
+        "score": "0–0",
         "status": "live",
-        "liveLabel": "70'"
+        "liveLabel": "2'"
       }
     ]
   },
@@ -2337,14 +2337,14 @@
     {
       "pos": 3,
       "team": "Atlético Madrid",
-      "pts": 38,
-      "pj": 18,
-      "g": 12,
+      "pts": 41,
+      "pj": 19,
+      "g": 13,
       "e": 2,
       "p": 4,
-      "gf": 39,
-      "gc": 22,
-      "dg": 17
+      "gf": 41,
+      "gc": 23,
+      "dg": 18
     },
     {
       "pos": 4,
@@ -2397,13 +2397,13 @@
     {
       "pos": 8,
       "team": "Real Sociedad",
-      "pts": 25,
-      "pj": 18,
+      "pts": 26,
+      "pj": 19,
       "g": 8,
-      "e": 1,
+      "e": 2,
       "p": 9,
-      "gf": 28,
-      "gc": 37,
+      "gf": 29,
+      "gc": 38,
       "dg": -9
     },
     {
@@ -2434,13 +2434,13 @@
       "pos": 11,
       "team": "Rayo Vallecano",
       "pts": 21,
-      "pj": 17,
+      "pj": 18,
       "g": 6,
       "e": 3,
-      "p": 8,
-      "gf": 21,
-      "gc": 32,
-      "dg": -11
+      "p": 9,
+      "gf": 22,
+      "gc": 34,
+      "dg": -12
     },
     {
       "pos": 12,
@@ -2456,6 +2456,18 @@
     },
     {
       "pos": 13,
+      "team": "Osasuna",
+      "pts": 20,
+      "pj": 18,
+      "g": 5,
+      "e": 5,
+      "p": 8,
+      "gf": 18,
+      "gc": 33,
+      "dg": -15
+    },
+    {
+      "pos": 14,
       "team": "Deportivo",
       "pts": 19,
       "pj": 17,
@@ -2467,24 +2479,12 @@
       "dg": -7
     },
     {
-      "pos": 14,
-      "team": "Osasuna",
-      "pts": 19,
-      "pj": 17,
-      "g": 5,
-      "e": 4,
-      "p": 8,
-      "gf": 17,
-      "gc": 32,
-      "dg": -15
-    },
-    {
       "pos": 15,
       "team": "Valencia",
-      "pts": 17,
-      "pj": 17,
+      "pts": 18,
+      "pj": 18,
       "g": 4,
-      "e": 5,
+      "e": 6,
       "p": 8,
       "gf": 15,
       "gc": 25,
@@ -2517,10 +2517,10 @@
     {
       "pos": 18,
       "team": "Levante",
-      "pts": 13,
-      "pj": 17,
+      "pts": 14,
+      "pj": 18,
       "g": 2,
-      "e": 7,
+      "e": 8,
       "p": 8,
       "gf": 22,
       "gc": 31,
@@ -2557,7 +2557,7 @@
       "liveGames": 1,
       "pendingOfficialGames": 0,
       "sourceIncludesLive": false,
-      "updatedAt": "2027-01-02T15:31+01:00",
+      "updatedAt": "2027-01-02T21:02+01:00",
       "trackedGames": {
         "401882750": {
           "eventId": "401882750",
@@ -2567,7 +2567,7 @@
           "homeScore": 1,
           "awayScore": 2,
           "score": "1–2",
-          "status": "live",
+          "status": "finished",
           "homeBase": {
             "pj": 17,
             "pts": 21,
@@ -2586,6 +2586,57 @@
             "gf": 39,
             "gc": 22
           },
+          "absorbed": true
+        },
+        "401882753": {
+          "eventId": "401882753",
+          "date": "2027-01-02",
+          "home": "Levante",
+          "away": "Valencia",
+          "homeScore": 0,
+          "awayScore": 0,
+          "score": "0–0",
+          "status": "finished",
+          "absorbed": true
+        },
+        "401882748": {
+          "eventId": "401882748",
+          "date": "2027-01-02",
+          "home": "Real Sociedad",
+          "away": "Osasuna",
+          "homeScore": 1,
+          "awayScore": 1,
+          "score": "1–1",
+          "status": "finished",
+          "absorbed": true
+        },
+        "401882754": {
+          "eventId": "401882754",
+          "date": "2027-01-02",
+          "home": "Espanyol",
+          "away": "Barcelona",
+          "homeScore": 0,
+          "awayScore": 0,
+          "score": "0–0",
+          "status": "live",
+          "homeBase": {
+            "pj": 17,
+            "pts": 21,
+            "g": 5,
+            "e": 6,
+            "p": 6,
+            "gf": 19,
+            "gc": 17
+          },
+          "awayBase": {
+            "pj": 18,
+            "pts": 51,
+            "g": 17,
+            "e": 0,
+            "p": 1,
+            "gf": 71,
+            "gc": 18
+          },
           "absorbed": false
         }
       }
@@ -2595,7 +2646,7 @@
       "liveGames": 0,
       "pendingOfficialGames": 0,
       "sourceIncludesLive": false,
-      "updatedAt": "2027-01-02T15:31+01:00"
+      "updatedAt": "2027-01-02T21:02+01:00"
     }
   },
   "championsOfficialStandings": [
@@ -3039,11 +3090,11 @@
       "phase": "active",
       "windowStart": "2027-01-02",
       "windowEnd": "2027-01-04",
-      "finished": 0,
+      "finished": 3,
       "total": 10,
       "live": 1,
       "postponed": 0,
-      "updatedAt": "2027-01-02T15:30+01:00",
+      "updatedAt": "2027-01-02T21:01+01:00",
       "matches": [
         {
           "eventId": "401882750",
@@ -3057,8 +3108,7 @@
           "homeScore": 1,
           "awayScore": 2,
           "score": "1–2",
-          "status": "live",
-          "liveLabel": "70'",
+          "status": "finished",
           "officialSource": "LALIGA"
         },
         {
@@ -3073,8 +3123,7 @@
           "homeScore": 0,
           "awayScore": 0,
           "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null,
+          "status": "finished",
           "officialSource": "LALIGA"
         },
         {
@@ -3086,11 +3135,10 @@
           "kickoff": "2027-01-02T18:30+01:00",
           "home": "Real Sociedad",
           "away": "CA Osasuna",
-          "homeScore": 0,
-          "awayScore": 0,
-          "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null,
+          "homeScore": 1,
+          "awayScore": 1,
+          "score": "1–1",
+          "status": "finished",
           "officialSource": "LALIGA"
         },
         {
@@ -3105,8 +3153,8 @@
           "homeScore": 0,
           "awayScore": 0,
           "score": "0–0",
-          "status": "scheduled",
-          "liveLabel": null,
+          "status": "live",
+          "liveLabel": "1'",
           "officialSource": "LALIGA"
         },
         {
@@ -3217,7 +3265,7 @@
       "total": 18,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2027-01-02T15:30+01:00",
+      "updatedAt": "2027-01-02T21:01+01:00",
       "matches": [
         {
           "eventId": "401915364",
@@ -3503,7 +3551,7 @@
       "total": 10,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2027-01-02T15:30+01:00",
+      "updatedAt": "2027-01-02T21:01+01:00",
       "matches": [
         {
           "eventId": "",
@@ -3677,7 +3725,7 @@
       "total": 18,
       "live": 0,
       "postponed": 0,
-      "updatedAt": "2027-01-02T15:30+01:00",
+      "updatedAt": "2027-01-02T21:01+01:00",
       "matches": [
         {
           "eventId": "401915346",
@@ -3964,7 +4012,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4138,7 +4186,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4312,7 +4360,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4486,7 +4534,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4660,7 +4708,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -4834,7 +4882,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5008,7 +5056,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5182,7 +5230,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5356,7 +5404,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5530,7 +5578,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5704,7 +5752,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -5878,7 +5926,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6052,7 +6100,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6226,7 +6274,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6400,7 +6448,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6574,7 +6622,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6748,7 +6796,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -6918,11 +6966,11 @@
         "phase": "active",
         "windowStart": "2027-01-02",
         "windowEnd": "2027-01-04",
-        "finished": 0,
+        "finished": 3,
         "total": 10,
         "live": 1,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "401882750",
@@ -6936,8 +6984,7 @@
             "homeScore": 1,
             "awayScore": 2,
             "score": "1–2",
-            "status": "live",
-            "liveLabel": "70'",
+            "status": "finished",
             "officialSource": "LALIGA"
           },
           {
@@ -6952,8 +6999,7 @@
             "homeScore": 0,
             "awayScore": 0,
             "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null,
+            "status": "finished",
             "officialSource": "LALIGA"
           },
           {
@@ -6965,11 +7011,10 @@
             "kickoff": "2027-01-02T18:30+01:00",
             "home": "Real Sociedad",
             "away": "CA Osasuna",
-            "homeScore": 0,
-            "awayScore": 0,
-            "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "score": "1–1",
+            "status": "finished",
             "officialSource": "LALIGA"
           },
           {
@@ -6984,8 +7029,8 @@
             "homeScore": 0,
             "awayScore": 0,
             "score": "0–0",
-            "status": "scheduled",
-            "liveLabel": null,
+            "status": "live",
+            "liveLabel": "2'",
             "officialSource": "LALIGA"
           },
           {
@@ -7096,7 +7141,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7270,7 +7315,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7444,7 +7489,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7618,7 +7663,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7792,7 +7837,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -7966,7 +8011,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8140,7 +8185,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8314,7 +8359,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8488,7 +8533,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8662,7 +8707,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -8836,7 +8881,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9010,7 +9055,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:01+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9184,7 +9229,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9358,7 +9403,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9532,7 +9577,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9706,7 +9751,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -9880,7 +9925,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10054,7 +10099,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10228,7 +10273,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:30+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10402,7 +10447,7 @@
         "total": 10,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "",
@@ -10578,7 +10623,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915452",
@@ -10862,7 +10907,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915418",
@@ -11128,7 +11173,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915403",
@@ -11394,7 +11439,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915311",
@@ -11660,7 +11705,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915380",
@@ -11926,7 +11971,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915290",
@@ -12192,7 +12237,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915364",
@@ -12476,7 +12521,7 @@
         "total": 18,
         "live": 0,
         "postponed": 0,
-        "updatedAt": "2027-01-02T15:31+01:00",
+        "updatedAt": "2027-01-02T21:02+01:00",
         "matches": [
           {
             "eventId": "401915346",
@@ -12753,7 +12798,7 @@
     }
   },
   "jornadasCatalogMeta": {
-    "updatedAt": "2027-01-02T15:31+01:00",
+    "updatedAt": "2027-01-02T21:02+01:00",
     "laligaLoaded": 38,
     "championsLoaded": 8,
     "rebuiltAt": "2026-09-18T21:52+02:00",
